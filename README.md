@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Anthony 👋
+💻 Computer Science Graduate | Open to Work
 
-<!--
-**AnthonyAwote/AnthonyAwote** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧠 Core Computer Science Skills
+- **Languages:** Python, Java, C++, JavaScript, C
+- **Data Structures & Algorithms:** Arrays, Linked Lists, Stacks, Queues, Trees, Graphs, Hash Tables
+- **Concepts:** Object-Oriented Programming, Design Patterns, Recursion, Multithreading
+- **Systems:** Operating Systems, Computer Networks, Distributed Systems
+- **Databases:** SQL, PostgreSQL, MongoDB
+- **Software Engineering:** REST APIs, Agile, Testing, Debugging
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+Git, GitHub, Linux, Docker, VS Code, IntelliJ, AWS
